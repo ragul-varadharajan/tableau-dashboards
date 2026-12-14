@@ -7,7 +7,7 @@
 
 **Data:** [Our World in Data CO2 dataset](https://github.com/owid/co2-data)
 
-[View on Tableau Public](paste-link)
+[View on Tableau Public]((https://public.tableau.com/app/profile/ragul.varadharajan/viz/Coniston_Work/Story1))
 
 ![CO2 dashboard](co2.png)
 
@@ -18,6 +18,6 @@
 
 **Data:** Formula 1 World Championship dataset (Kaggle)
 
-[View on Tableau Public](paste-link)
+[View on Tableau Public](https://public.tableau.com/app/profile/ragul.varadharajan/viz/Formula1_17967785258980/Story1)
 
 ![F1 dashboard](f1.png)
